@@ -1,0 +1,148 @@
+.chrison-blog-helper-status *,
+.chrison-blog-helper-status *::before,
+.chrison-blog-helper-status *::after {
+	box-sizing: initial;
+}
+
+.chrison-blog-helper-status {
+	-webkit-animation: 1s ease-out backwards;
+	-moz-animation: 1s ease-out backwards;
+	-ms-animation: 1s ease-out backwards;
+	-o-animation: 1s ease-out backwards;
+	animation: 1s ease-out backwards;
+}
+
+.chrison-blog-helper-status {
+	-webkit-animation-name: fadein ;
+	-moz-animation-name: fadein;
+	-ms-animation-name: fadein;
+	-o-animation-name: fadein;
+	animation-name: fadein;
+}
+.chrison-blog-helper-status {
+	display: flex;
+	flex-direction: column-reverse;
+	align-items: flex-start;
+	position: fixed;
+	bottom: 48px;
+	left: 50%;
+	padding: 5px 30px 5px 15px;
+	width: auto;
+	height: auto;
+	max-width: 360px;
+	max-height: 75px;
+	border-radius: 15px 15px 15px 0;
+	background-color: rgba(60 198 99 / 90%);
+	-webkit-transform: translate(-50%, 0%);
+	-moz-transform: translate(-50%, 0%);
+	-ms-transform: translate(-50%, 0%);
+	-o-transform: translate(-50%, 0%);
+	transform: translate(-50%, 0%);
+	z-index: 999999995;
+}
+
+
+.chrison-blog-helper-status-gravatar {
+	display: inherit;
+	position: absolute;
+	left: -32px;
+	bottom: -36px;
+	border-radius: 50%;
+	background-color: white;
+}
+
+.chrison-blog-helper-status-gravatar img {
+	width: 32px;
+	height: 32px;
+	border-radius: 50%;
+	border: 3px solid white;
+	background-color: transparent;
+}
+
+.chrison-blog-helper-status-content {
+	display: flex;
+	align-items: center;
+}
+
+.chrison-blog-helper-status-content img {
+	margin-right: 5px;
+	width: 48px;
+	height: 48px;
+	border: 0;
+}
+
+.chrison-blog-helper-status-content span {
+	font-size: 14px;
+	color: white;
+	line-height: 1.2;
+	font-weight: normal;
+	text-align: justify;
+}
+
+@-webkit-keyframes fadein {
+
+	0% {
+		transform: translate(-50%, 5px);
+		opacity: 0;
+	}
+
+	100% {
+		transform: translate(-50%, 0%);
+		opacity: 1;
+	}
+
+}
+
+@-moz-keyframes fadein {
+
+	0% {
+		transform: translate(-50%, 5px);
+		opacity: 0;
+	}
+
+	100% {
+		transform: translate(-50%, 0%);
+		opacity: 1;
+	}
+
+}
+
+@-ms-keyframes fadein {
+
+	0% {
+		transform: translate(-50%, 5px);
+		opacity: 0;
+	}
+
+	100% {
+		transform: translate(-50%, 0%);
+		opacity: 1;
+	}
+
+}
+
+@keyframes fadein {
+
+	0% {
+		transform: translate(-50%, 5px);
+		opacity: 0;
+	}
+
+	100% {
+		transform: translate(-50%, 0%);
+		opacity: 1;
+	}
+
+}
+
+@media screen and (max-width: 400px) {
+
+	.chrison-blog-helper-status {
+		max-width: calc(100% - 128px);
+	}
+
+	.chrison-blog-helper-status-content {
+		font-size: 12px;
+	}
+
+}
